@@ -300,21 +300,6 @@ MD5sum: 56b1fb55f57a73eb60cd4193767cef77
 SHA1: 7e85ab8d880f44c96599bd464c977d9d1dd6a574
 SHA256: 78ec46669268433c86470ff6e6b0af3fc9b56413dcd240bb2413ca46a203e371
 
-Package: mortyick.snowboard.respringextension
-Name: SnowBoard Respring Extension
-Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
-Description: Respring icon extension for SnowBoard
-Maintainer: Mortyick
-Author: Mortyick
-Section: SnowBoard Extensions
-Architecture: iphoneos-arm64
-Version: 1.2
-Filename: ./debs/mortyick.snowboard.respringextension_1.2_iphoneos-arm64.deb
-Size: 22440
-MD5sum: a14698843f70a4e305e85350ea22a002
-SHA1: d86d93edead8bd32c546c45089bcbc67d0e0772c
-SHA256: 14aef272d9a54067bfe45ddfff5e6b02d461f400ab6b4e0f0e2830dd93623740
-
 Package: com.mortyick.anya
 Version: 1.0
 Section: Respring Themes
